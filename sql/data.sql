@@ -1,4 +1,10 @@
-
+INSERT INTO categories(name_) 
+VALUES
+("Plante d'intérieur"),
+("Succulente"),
+("Aromatique"),
+("Plante ornementale"),
+("Arbre fruitier");
 
 INSERT INTO plante (nom, prix_vente, stock, category_id)
 VALUES
