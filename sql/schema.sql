@@ -8,12 +8,12 @@ CREATE TABLE IF NOT EXISTS plante (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nom VARCHAR(255) NOT NULL UNIQUE,
     prix_vente DECIMAL(10,2) NOT NULL check (prix_vente > 0),
-    stock INT DEFAULT 10 CHECK (stock >= 0),
-    category_id INT NOT NULL,
-    FOREIGN KEY (category_id) references categories(id) on delete no action
+    stock INT DEFAULT 10 CHECK (stock  categories(id) on delete no action
 );
 
-CREATE TABLE IF NOT EXISTS fournisseur (
+CREATE TABLE IF NOT EXISTS fournisseur (>= 0),
+    category_id INT NOT NULL,
+    FOREIGN KEY (category_id) references
     id INT PRIMARY KEY AUTO_INCREMENT,
     nom VARCHAR(255) NOT NULL,
     ville VARCHAR(255) DEFAULT 'Safi'
